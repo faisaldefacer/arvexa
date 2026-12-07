@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arvexa Digital Solution |Smart • Secure • Scalable</title>
+    <meta name="description"
+        content="Arvexa Digital Solution adalah mitra konsultan IT & transformasi digital yang menghadirkan solusi Web, Aplikasi, UI/UX, Digital Marketing, dan Cyber Security , AI Automation berstandar enterprise.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        (function () {
+            try {
+                const saved = localStorage.getItem('arvexa-theme');
+                if (saved === 'light' || saved === 'dark') {
+                    document.documentElement.setAttribute('data-theme', saved);
+                }
+            } catch (e) { }
+        })();
+    </script>
+</head>
+
+<body>
+    <!-- Subtle Ambient Background -->
+    <div class="ambient-canvas" aria-hidden="true">
+        <div class="ambient-orb orb-1"></div>
+        <div class="ambient-orb orb-2"></div>
+        <div class="ambient-grid"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#home" class="brand" aria-label="Arvexa Digital Solution Home">
+                <div class="anim-logo">
+                    <svg class="anim-logo-svg" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="arvexaGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#f5e3b3" />
+                                <stop offset="50%" stop-color="#dfbc6d" />
+                                <stop offset="100%" stop-color="#b88933" />
+                            </linearGradient>
+                        </defs>
+                        <!-- Precision Outer Ring -->
+                        <circle class="logo-ring" cx="30" cy="30" r="26" fill="none" stroke="url(#arvexaGold)"
+                            stroke-width="1" stroke-dasharray="10 4 2 4" />
+                        <!-- Inner Octagonal Halo -->
+                        <circle class="logo-glow" cx="30" cy="30" r="20" fill="none" stroke="url(#arvexaGold)"
+                            stroke-width="0.6" opacity="0.45" />
+                        <!-- Architectural Monogram 'A' -->
+                        <path d="M30 14 L18 43 L23.5 43 L30 26.5 L36.5 43 L42 43 Z" fill="url(#arvexaGold)" />
+                        <!-- Precision Crossbar / Apex Node -->
+                        <path class="logo-cutout" d="M24 35.5 L36 35.5 L34.5 39 L25.5 39 Z" fill="#06080f" />
+                        <path d="M25.2 36.2 L34.8 36.2" stroke="url(#arvexaGold)" stroke-width="1.8"
+                            stroke-linecap="round" />
+                        <!-- Orbiting Accent Dot -->
+                        <circle class="orbit-dot" cx="30" cy="30" r="2.2" fill="#f5e3b3" />
+                    </svg>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-title">ARVEXA</span>
+                    <span class="brand-subtitle">DIGITAL SOLUTION</span>
+                </div>
+            </a>
+
+            <nav class="nav" id="nav-menu" aria-label="Navigasi Utama">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#tentang" class="nav-link">Tentang</a></li>
+                    <li><a href="#layanan" class="nav-link">Layanan</a></li>
+                    <li><a href="#portofolio" class="nav-link">Portofolio</a></li>
+                    <li><a href="#proses" class="nav-link">Proses</a></li>
+                    <li><a href="#kontak" class="nav-link">Kontak</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Aktifkan mode terang"
+                    title="Ganti Mode Terang / Gelap">
+                    <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
+                    <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
+                </button>
+                <a href="#kontak" class="btn-gold btn-sm hidden-mobile">
+                    <span>Konsultasi</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <button class="menu-btn visible-mobile" id="menu-toggle" aria-label="Buka Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content reveal">
+                    <div class="eyebrow-pill">
+                        <span class="pulse-dot"></span>
+                        <span> SMART &bull; SECURE &bull; SCALABLE</span>
+                    </div>
+                    <h1>
+                        Merancang Ekosistem Digital
+                        <span class="headline-serif text-gold">Berkelas &amp; Terpercaya</span>
+                    </h1>
+                    <p class="hero-desc">
+                        ARVEXA hadir dengan keyakinan bahwa setiap bisnis memiliki potensi untuk berkembang lebih jauh.
+                        Melalui perpaduan teknologi, kreativitas, dan strategi, kami berkomitmen membantu perusahaan
+                        membangun identitas digital yang kuat, sistem yang lebih efisien.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="https://wa.me/6289678306400?text=Halo%20Arvexa%20Digital%20Solution,%20saya%20ingin%20berkonsultasi%20mengenai%20kebutuhan%20digital%20bisnis%20saya."
+                            target="_blank" rel="noopener" class="btn-gold">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <span>Konsultasi Gratis</span>
+                        </a>
+                        <a href="#layanan" class="btn-outline-gold">
+                            <span>Eksplorasi Layanan</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+
+                </div>
+
+                <!-- Interactive Architectural Console -->
+                <div class="hero-visual reveal delay-1">
+                    <div class="console-frame">
+                        <div class="console-topbar">
+                            <div class="console-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="console-title">ARVEXA // SUITE OS v4.2</div>
+                            <div class="console-status">
+                                <span class="status-led"></span> ONLINE
+                            </div>
+                        </div>
+
+                        <div class="console-tabs" role="tablist" aria-label="Simulasi Sistem Arvexa">
+                            <button class="c-tab active" data-tab="core" role="tab" aria-selected="true">
+                                <i class="fa-solid fa-terminal"></i> Core Engine
+                            </button>
+                            <button class="c-tab" data-tab="ai" role="tab" aria-selected="false">
+                                <i class="fa-solid fa-robot"></i> AI Agents
+                            </button>
+                            <button class="c-tab" data-tab="security" role="tab" aria-selected="false">
+                                <i class="fa-solid fa-shield-halved"></i> Cyber Shield
+                            </button>
+                            <button class="c-tab" data-tab="growth" role="tab" aria-selected="false">
+                                <i class="fa-solid fa-chart-line"></i> Growth Pulse
+                            </button>
+                        </div>
+
+                        <div class="console-body">
+                            <!-- Tab 1: Core Engine -->
+                            <div class="console-pane active" id="pane-core">
+                                <div class="terminal-card">
+                                    <div class="terminal-head">
+                                        <span>arvexa-deploy.sh</span>
+                                        <span class="tag-mono">PROD</span>
+                                    </div>
+                                    <div class="terminal-lines">
+                                        <p><span class="t-prompt">$</span> init arvexa-architecture --tier=enterprise
+                                        </p>
+                                        <p class="t-muted">&rsaquo; Compiling responsive web &amp; mobile modules...</p>
+                                        <p class="t-muted">&rsaquo; Applying zero-trust security headers...</p>
+                                        <p class="t-muted">&rsaquo; Optimizing Core Web Vitals (Score: 99/100)...</p>
+                                        <p class="t-gold">&check; SYSTEM DEPLOYED &amp; VERIFIED</p>
+                                    </div>
+                                </div>
+                                <div class="console-mini-grid">
+                                    <div class="mini-stat-box">
+                                        <span class="ms-label">LATENCY</span>
+                                        <span class="ms-val">14 ms</span>
+                                    </div>
+                                    <div class="mini-stat-box">
+                                        <span class="ms-label">UPTIME</span>
+                                        <span class="ms-val text-green">99.98%</span>
+                                    </div>
+                                    <div class="mini-stat-box">
+                                        <span class="ms-label">ENCRYPTION</span>
+                                        <span class="ms-val text-gold">AES-256</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tab 2: AI Agents -->
+                            <div class="console-pane" id="pane-ai">
+                                <div class="ai-panel">
+                                    <div class="ai-header">
+                                        <div>
+                                            <span class="tag-mono">ORCHESTRATOR ACTIVE</span>
+                                            <h4>Autonomous AI Workflow</h4>
+                                        </div>
+                                        <span class="gp-badge">12.4K Tasks/Day</span>
+                                    </div>
+                                    <div class="ai-nodes">
+                                        <div class="ai-node-item">
+                                            <i class="fa-solid fa-comments text-gold"></i>
+                                            <div>
+                                                <strong>CS &amp; Sales AI Agent</strong>
+                                                <span>Respon otomatis WhatsApp &amp; Web 24/7</span>
+                                            </div>
+                                            <span class="ai-state">LIVE</span>
+                                        </div>
+                                        <div class="ai-node-item">
+                                            <i class="fa-solid fa-diagram-project text-gold"></i>
+                                            <div>
+                                                <strong>CRM &amp; Invoice Pipeline</strong>
+                                                <span>Sinkronisasi data &amp; laporan instan</span>
+                                            </div>
+                                            <span class="ai-state">98.4%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tab 3: Cyber Shield -->
+                            <div class="console-pane" id="pane-security">
+                                <div class="radar-panel">
+                                    <div class="radar">
+                                        <div class="radar-ring-inner"></div>
+                                        <div class="scanner"></div>
+                                        <div class="r-node rn-1 pulse"></div>
+                                        <div class="r-node rn-2 pulse"></div>
+                                        <div class="r-node rn-3 pulse"></div>
+                                    </div>
+                                    <div class="radar-info">
+                                        <span class="tag-mono">SOC ACTIVE</span>
+                                        <h4>Zero-Trust Perimeter</h4>
+                                        <p>Pemantauan kerentanan real-time, proteksi DDoS, serta enkripsi end-to-end
+                                            menjaga aset digital Anda tetap aman.</p>
+                                        <div class="sec-badges">
+                                            <span><i class="fa-solid fa-check"></i> SSL/TLS 1.3</span>
+                                            <span><i class="fa-solid fa-check"></i> WAF Active</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tab 3: Growth Pulse -->
+                            <div class="console-pane" id="pane-growth">
+                                <div class="growth-panel">
+                                    <div class="gp-header">
+                                        <div>
+                                            <span class="tag-mono">ANALYTICS LIVE</span>
+                                            <h4>Konversi &amp; Performa Brand</h4>
+                                        </div>
+                                        <span class="gp-badge">+284% ROI</span>
+                                    </div>
+                                    <div class="gp-bars">
+                                        <div class="gp-bar-col"><span>Q1</span>
+                                            <div class="bar-track">
+                                                <div class="bar-fill" style="--h:42%"></div>
+                                            </div>
+                                        </div>
+                                        <div class="gp-bar-col"><span>Q2</span>
+                                            <div class="bar-track">
+                                                <div class="bar-fill" style="--h:60%"></div>
+                                            </div>
+                                        </div>
+                                        <div class="gp-bar-col"><span>Q3</span>
+                                            <div class="bar-track">
+                                                <div class="bar-fill" style="--h:78%"></div>
+                                            </div>
+                                        </div>
+                                        <div class="gp-bar-col"><span>Q4</span>
+                                            <div class="bar-track">
+                                                <div class="bar-fill gold" style="--h:96%"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="gp-foot">
+                                        <span>Organic Traffic &uarr; 3.4x</span>
+                                        <span>CPA Reduction &darr; 32%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statement Strip -->
+        <section class="statement-strip">
+            <div class="container">
+                <div class="statement-inner reveal">
+                    <p class="statement-kicker">FILOSOFI ARVEXA</p>
+                    <h2>TECHNOLOGY THAT MOVES BUSINESS FORWARD.<span class="text-gold"></span></h2>
+                    <p class="statement-sub">Melalui inovasi, kreativitas, dan solusi teknologi yang tepat, ARVEXA hadir
+                        untuk membantu setiap bisnis berkembang, beradaptasi, dan melangkah lebih jauh di era digital.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="tentang" class="about-section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-media reveal">
+                        <div class="about-image-frame">
+                            <img src="images/about-image.jpg"
+                                alt="Lingkungan Infrastruktur dan Rekayasa IT Arvexa Digital Solution"
+                                class="about-image">
+                            <div class="about-floating-card">
+                                <div class="afc-icon"><i class="fa-solid fa-gem"></i></div>
+                                <div>
+                                    <strong>Arvexa Standard</strong>
+                                    <span>Kualitas &amp; Keamanan Terukur</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-content reveal delay-1">
+                        <span class="section-label">TENTANG KAMI</span>
+                        <h2 class="section-heading">
+                            Mitra Strategis Transformasi Digital
+                            <span class="headline-serif text-gold">untuk Masa Depan Bisnis</span>
+                        </h2>
+                        <p class="about-lead">
+                            <strong>Arvexa Digital Solution</strong> adalah perusahaan konsultan dan pengembang
+                            teknologi informasi yang menggabungkan rekayasa perangkat lunak modern, estetika desain
+                            kontemporer, serta proteksi keamanan siber.
+                        </p>
+                        <p class="about-body">
+                            Kami percaya solusi digital terbaik bukan sekadar tampil memukau, tetapi juga cepat, aman,
+                            mudah dikelola, dan memberikan dampak nyata pada pertumbuhan bisnis Anda.
+                        </p>
+
+                        <div class="about-pillars">
+                            <div class="pillar-item">
+                                <i class="fa-solid fa-compass-drafting text-gold"></i>
+                                <div>
+                                    <h4>Desain Berorientasi Brand</h4>
+                                    <p>Identitas visual yang berkarakter, elegan, dan memperkuat kredibilitas.</p>
+                                </div>
+                            </div>
+                            <div class="pillar-item">
+                                <i class="fa-solid fa-microchip text-gold"></i>
+                                <div>
+                                    <h4>Arsitektur Skalabel</h4>
+                                    <p>Sistem siap tumbuh seiring ekspansi pengguna dan transaksi bisnis.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="layanan" class="services-section">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="section-label">LAYANAN UNGGULAN</span>
+                    <h2 class="section-heading">
+                        Solusi Terintegrasi untuk
+                        <span class="headline-serif text-gold">Setiap Kebutuhan Digital</span>
+                    </h2>
+                    <p class="section-subtitle">Dari perancangan konsep hingga pengamanan infrastruktur, seluruh layanan
+                        tersedia dalam satu ekosistem terpadu.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <article class="service-card reveal" data-project="web">
+                        <div class="service-card-top">
+                            <div class="service-icon"><i class="fa-solid fa-globe"></i></div>
+                            <span class="service-num">01</span>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>Website korporat, portal B2B, hingga e-commerce berkecepatan tinggi, SEO-ready, dan responsif
+                            di seluruh perangkat.</p>
+                        <ul class="service-tags">
+                            <li>Company Profile</li>
+                            <li>E-Commerce</li>
+                            <li>Custom Web App</li>
+                        </ul>
+                        <button class="btn-case-study" data-project="web">
+                            <span>Lihat Studi Kasus</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </article>
+
+                    <!-- Service 2 -->
+                    <article class="service-card reveal" data-project="app">
+                        <div class="service-card-top">
+                            <div class="service-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                            <span class="service-num">02</span>
+                        </div>
+                        <h3>Application Development</h3>
+                        <p>Pengembangan aplikasi mobile Android &amp; iOS serta sistem operasional khusus (ERP, POS,
+                            SaaS) yang andal.</p>
+                        <ul class="service-tags">
+                            <li>iOS &amp; Android</li>
+                            <li>Cloud POS</li>
+                            <li>Enterprise System</li>
+                        </ul>
+                        <button class="btn-case-study" data-project="app">
+                            <span>Lihat Studi Kasus</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </article>
+
+                    <!-- Service 3 -->
+                    <article class="service-card reveal" data-project="design">
+                        <div class="service-card-top">
+                            <div class="service-icon"><i class="fa-solid fa-pen-nib"></i></div>
+                            <span class="service-num">03</span>
+                        </div>
+                        <h3>Design &amp; Creative</h3>
+                        <p>Perancangan UI/UX interaktif, rebranding identitas visual, logo premium, serta aset kreatif
+                            berstandar editorial.</p>
+                        <ul class="service-tags">
+                            <li>UI/UX Design</li>
+                            <li>Brand Identity</li>
+                            <li>Design System</li>
+                        </ul>
+                        <button class="btn-case-study" data-project="design">
+                            <span>Lihat Studi Kasus</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </article>
+
+                    <!-- Service 4 -->
+                    <article class="service-card reveal" data-project="marketing">
+                        <div class="service-card-top">
+                            <div class="service-icon"><i class="fa-solid fa-chart-line"></i></div>
+                            <span class="service-num">04</span>
+                        </div>
+                        <h3>Digital Marketing</h3>
+                        <p>Strategi pertumbuhan berbasis data melalui SEO teknis, performance ads, dan manajemen
+                            kampanye digital berkonversi tinggi.</p>
+                        <ul class="service-tags">
+                            <li>SEO Strategy</li>
+                            <li>Performance Ads</li>
+                            <li>Analytics</li>
+                        </ul>
+                        <button class="btn-case-study" data-project="marketing">
+                            <span>Lihat Studi Kasus</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </article>
+
+                    <!-- Service 5 -->
+                    <article class="service-card reveal" data-project="security">
+                        <div class="service-card-top">
+                            <div class="service-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                            <span class="service-num">05</span>
+                        </div>
+                        <h3>Cyber Security &amp; Infrastructure</h3>
+                        <p>Audit keamanan menyeluruh, Penetration Testing, penguatan server, dan monitoring SOC untuk
+                            melindungi data strategis perusahaan dari ancaman siber.</p>
+                        <ul class="service-tags">
+                            <li>Penetration Testing</li>
+                            <li>Security Audit</li>
+                            <li>Hardening &amp; SOC</li>
+                        </ul>
+                        <button class="btn-case-study" data-project="security">
+                            <span>Lihat Studi Kasus</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </article>
+
+                    <!-- Service 6 -->
+                    <article class="service-card reveal" data-project="ai">
+                        <div class="service-card-top">
+                            <div class="service-icon"><i class="fa-solid fa-robot"></i></div>
+                            <span class="service-num">06</span>
+                        </div>
+                        <h3>AI Automation</h3>
+                        <p>Otomatisasi alur kerja bisnis, asisten AI cerdas berbasis LLM, serta integrasi agen otonom ke
+                            CRM, ERP, dan WhatsApp untuk efisiensi 24/7.</p>
+                        <ul class="service-tags">
+                            <li>AI Agents</li>
+                            <li>Workflow &amp; n8n</li>
+                            <li>LLM &amp; RAG</li>
+                        </ul>
+                        <button class="btn-case-study" data-project="ai">
+                            <span>Lihat Studi Kasus</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        </article>
+        </div>
+        </div>
+        </section>
+
+        <!-- Process Section -->
+        <section id="proses" class="process-section">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="section-label">METODOLOGI KERJA</span>
+                    <h2 class="section-heading">
+                        Alur Kolaborasi yang
+                        <span class="headline-serif text-gold">Terstruktur &amp; Transparan</span>
+                    </h2>
+                </div>
+
+                <div class="process-grid">
+                    <div class="process-step reveal">
+                        <div class="step-num">01</div>
+                        <h4>Discovery &amp; Strategi</h4>
+                        <p>Membedah kebutuhan bisnis, target audiens, serta tantangan teknis untuk merumuskan blueprint
+                            yang tepat.</p>
+                    </div>
+                    <div class="process-step reveal">
+                        <div class="step-num">02</div>
+                        <h4>Arsitektur &amp; UI/UX</h4>
+                        <p>Merancang wireframe, prototipe interaktif, serta estetika antarmuka elegan yang nyaman
+                            digunakan.</p>
+                    </div>
+                    <div class="process-step reveal">
+                        <div class="step-num">03</div>
+                        <h4>Engineering &amp; Security</h4>
+                        <p>Pengembangan dengan standar clean code, integrasi API, dan pengujian keamanan berlapis
+                            sebelum rilis.</p>
+                    </div>
+                    <div class="process-step reveal">
+                        <div class="step-num">04</div>
+                        <h4>Launch &amp; Scale</h4>
+                        <p>Peluncuran mulus, pemantauan performa berkala, serta dukungan optimasi untuk pertumbuhan
+                            berkelanjutan.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Arvexa -->
+        <section class="why-us">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="section-label">KEUNGGULAN KAMI</span>
+                    <h2 class="section-heading">
+                        Mengapa Memilih
+                        <span class="headline-serif text-gold">Arvexa Digital Solution?</span>
+                    </h2>
+                </div>
+
+                <div class="benefits-grid">
+                    <div class="benefit-card reveal">
+                        <div class="benefit-icon"><i class="fa-solid fa-award"></i></div>
+                        <h4>Tim Berpengalaman</h4>
+                        <p>Ditangani oleh engineer, desainer, dan analis keamanan dengan rekam jejak lintas industri.
+                        </p>
+                    </div>
+                    <div class="benefit-card reveal">
+                        <div class="benefit-icon"><i class="fa-solid fa-layer-group"></i></div>
+                        <h4>Ekosistem Terintegrasi</h4>
+                        <p>Semua kebutuhan mulai dari branding, aplikasi, hingga cyber security berada dalam satu atap.
+                        </p>
+                    </div>
+                    <div class="benefit-card reveal">
+                        <div class="benefit-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <h4>Keamanan Prioritas Utama</h4>
+                        <p>Setiap produk dibangun dengan prinsip security-by-design guna menjaga integritas data Anda.
+                        </p>
+                    </div>
+                    <div class="benefit-card reveal">
+                        <div class="benefit-icon"><i class="fa-solid fa-arrow-trend-up"></i></div>
+                        <h4>Berorientasi Hasil</h4>
+                        <p>Keputusan teknologi dan pemasaran selalu bertumpu pada metrik bisnis yang terukur.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="kontak" class="contact-section">
+            <div class="container">
+                <div class="contact-wrapper reveal">
+                    <div class="contact-info-panel">
+                        <span class="section-label">MULAI KOLABORASI</span>
+                        <h2>Diskusikan Visi Digital <span class="headline-serif text-gold">Bisnis Anda</span></h2>
+                        <p class="contact-lead">Dapatkan sesi konsultasi gratis bersama tim Arvexa untuk memetakan
+                            solusi teknologi terbaik bagi perusahaan Anda.</p>
+
+                        <div class="contact-channels">
+                            <a href="https://wa.me/6289678306400" target="_blank" rel="noopener" class="channel-card">
+                                <div class="ch-icon wa"><i class="fa-brands fa-whatsapp"></i></div>
+                                <div>
+                                    <span class="ch-label">WhatsApp Langsung</span>
+                                    <strong class="ch-val">0896-7830-6400</strong>
+                                </div>
+                            </a>
+                            <a href="mailto:hello@arvexa.id" class="channel-card">
+                                <div class="ch-icon gold"><i class="fa-regular fa-envelope"></i></div>
+                                <div>
+                                    <span class="ch-label">Email Resmi</span>
+                                    <strong class="ch-val">hello@arvexa.id</strong>
+                                </div>
+                            </a>
+                            <div class="channel-card">
+                                <div class="ch-icon gold"><i class="fa-solid fa-globe"></i></div>
+                                <div>
+                                    <span class="ch-label">Website</span>
+                                    <strong class="ch-val">www.arvexa.id</strong>
+                                </div>
+                            </div>
+                            <div class="channel-card">
+                                <div class="ch-icon gold"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <span class="ch-label">Lokasi Studio</span>
+                                    <strong class="ch-val">Bandung, Indonesia</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-socials-row">
+                            <a href="https://www.instagram.com/arvexa.digital" target="_blank" rel="noopener"
+                                class="social-pill">
+                                <i class="fa-brands fa-instagram"></i> @arvexa.digital
+                            </a>
+                            <a href="https://www.tiktok.com/@arvexa.digital" target="_blank" rel="noopener"
+                                class="social-pill">
+                                <i class="fa-brands fa-tiktok"></i> @arvexa.digital
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-panel">
+                        <h3>Kirim Brief Konsultasi</h3>
+                        <p class="form-sub">Isi formulir singkat di bawah ini untuk terhubung langsung ke WhatsApp
+                            konsultan kami.</p>
+                        <form id="consultation-form" class="consult-form">
+                            <div class="form-group">
+                                <label for="c-name">Nama Lengkap</label>
+                                <input type="text" id="c-name" name="name" placeholder="Contoh: Raka Pratama" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="c-company">Perusahaan / Brand</label>
+                                <input type="text" id="c-company" name="company"
+                                    placeholder="Contoh: PT Nusantara Karya">
+                            </div>
+                            <div class="form-group">
+                                <label for="c-service">Layanan yang Dibutuhkan</label>
+                                <select id="c-service" name="service" required>
+                                    <option value="Web Development">Web Development</option>
+                                    <option value="Application Development">Application Development</option>
+                                    <option value="Design & Creative">Design &amp; Creative</option>
+                                    <option value="Digital Marketing">Digital Marketing</option>
+                                    <option value="Cyber Security">Cyber Security</option>
+                                    <option value="AI Automation">AI Automation</option>
+                                    <option value="Konsultasi Menyeluruh">Konsultasi Menyeluruh</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="c-message">Ceritakan Kebutuhan Anda</label>
+                                <textarea id="c-message" name="message" rows="3"
+                                    placeholder="Jelaskan target proyek atau kendala digital yang ingin diselesaikan..."
+                                    required></textarea>
+                            </div>
+                            <button type="submit" class="btn-gold btn-full">
+                                <i class="fa-brands fa-whatsapp"></i>
+                                <span>Kirim via WhatsApp</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="anim-logo anim-logo-sm">
+                            <svg class="anim-logo-svg" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="arvexaGold2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#f5e3b3" />
+                                        <stop offset="50%" stop-color="#dfbc6d" />
+                                        <stop offset="100%" stop-color="#b88933" />
+                                    </linearGradient>
+                                </defs>
+                                <circle class="logo-ring" cx="30" cy="30" r="26" fill="none" stroke="url(#arvexaGold2)"
+                                    stroke-width="1" stroke-dasharray="10 4 2 4" />
+                                <path d="M30 14 L18 43 L23.5 43 L30 26.5 L36.5 43 L42 43 Z" fill="url(#arvexaGold2)" />
+                                <path class="logo-cutout" d="M24 35.5 L36 35.5 L34.5 39 L25.5 39 Z" fill="#04060b" />
+                                <path d="M25.2 36.2 L34.8 36.2" stroke="url(#arvexaGold2)" stroke-width="1.8"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div class="brand-text">
+                            <span class="brand-title">ARVEXA</span>
+                            <span class="brand-subtitle">DIGITAL SOLUTION</span>
+                        </div>
+                    </div>
+                    <p class="footer-about">Partner teknologi strategis untuk menghadirkan produk digital yang elegan,
+                        aman, dan bertumbuh.</p>
+                    <div class="footer-socials">
+                        <a href="https://wa.me/6289678306400" target="_blank" rel="noopener" class="social-link"
+                            aria-label="WhatsApp Arvexa">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Navigasi</h5>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#tentang">Tentang Kami</a></li>
+                        <li><a href="#layanan">Layanan</a></li>
+                        <li><a href="#portofolio">Portofolio</a></li>
+                        <li><a href="#proses">Proses Kerja</a></li>
+                        <li><a href="#kontak">Kontak</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Layanan</h5>
+                    <ul>
+                        <li><a href="#layanan">Web Development</a></li>
+                        <li><a href="#layanan">App Development</a></li>
+                        <li><a href="#layanan">Design &amp; Creative</a></li>
+                        <li><a href="#layanan">Digital Marketing</a></li>
+                        <li><a href="#layanan">Cyber Security</a></li>
+                        <li><a href="#layanan">AI Automation</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col footer-contact-col">
+                    <h5>Hubungi Kami</h5>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <i class="fa-brands fa-whatsapp text-gold"></i>
+                            <a href="https://wa.me/6289678306400" target="_blank" rel="noopener">0896-7830-6400</a>
+                        </li>
+                        <li>
+                            <i class="fa-regular fa-envelope text-gold"></i>
+                            <a href="mailto:hello@arvexa.id">hello@arvexa.id</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-globe text-gold"></i>
+                            <span>www.arvexa.id</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-location-dot text-gold"></i>
+                            <span>Bandung, Indonesia</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Case Study Modal -->
+    <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true"
+        aria-labelledby="modal-title">
+        <div class="modal-card">
+            <button class="modal-close" id="modal-close" aria-label="Tutup Detail Proyek">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-img-wrap">
+                <img id="modal-img" src="" alt="">
+                <span class="modal-tag" id="modal-tag"></span>
+            </div>
+            <div class="modal-body">
+                <h3 id="modal-title"></h3>
+                <p id="modal-desc"></p>
+                <div class="modal-highlights" id="modal-highlights"></div>
+                <div class="modal-actions">
+                    <a id="modal-wa-link" href="#" target="_blank" rel="noopener" class="btn-gold">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span>Diskusikan Proyek Serupa</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6289678306400?text=Halo%20Arvexa%20Digital%20Solution,%20saya%20ingin%20berkonsultasi."
+        target="_blank" rel="noopener" class="floating-wa" aria-label="Chat WhatsApp Arvexa">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span>Konsultasi</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
